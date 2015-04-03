@@ -1,0 +1,3 @@
+One other major change to the MUD code has been the incorporation of EntityFramework and SQL Server for some data storage.  Looking at the code, I found that there were cases where data was written back out to flat files and this activity is fraught with problems.  Corruption of the files can occur, backups aren't kept, things can get overwritten, etc.  Storing "live" data in a database is a far more sensible and stable strategy.  Static data could also be stored there, but for now the primary concern was the live data.  
+
+Live data included: Character data (basic data, inventory, skills, languages, affects, friends, login history, and even stat history), Guilds, Channels, Auctions, Bans, Boards, News and finally Bug/Error logs.  
